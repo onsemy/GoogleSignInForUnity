@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 예시 AndroidManifest.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity android:name="me.onsemy.googlesigninlib.CustomUnityPlayerActivity"
+            android:label="GoogleSignInLib"
+            android:launchMode="singleTask">
+            <!-- 필요한 인텐트 필터 등 추가 -->
+        </activity>
+    </application>
+</manifest>
